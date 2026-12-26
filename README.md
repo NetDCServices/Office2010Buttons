@@ -2,6 +2,8 @@
 
 A themed Windows Forms button control written in VB.NET, in a single file.
 
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D6) ![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.7.2%2B-512BD4) ![Language](https://img.shields.io/badge/Language-VB.NET-5C2D91) ![License](https://img.shields.io/badge/License-MIT-green)
+
 <img width="470" height="352" alt="Office2010Buttons" src="https://github.com/user-attachments/assets/4c78b487-5eda-4570-9269-f30d776bcded" />
 
 [English](#english) | [فارسی](#persian)
