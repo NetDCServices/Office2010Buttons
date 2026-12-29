@@ -1,15 +1,16 @@
 # Office2010Button
 
-A themed Windows Forms button control written in VB.NET, in a single file.
-
 ![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.7.2%20%7C%204.8%20%7C%204.8.1-512BD4?logo=dotnet&logoColor=white)
 ![Language](https://img.shields.io/badge/language-VB.NET-004B87)
 ![UI](https://img.shields.io/badge/UI-WinForms-0078D4)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D6)
 ![Control](https://img.shields.io/badge/control-Button-6A737D)
 ![Dependencies](https://img.shields.io/badge/NuGet%20dependencies-none-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 <img width="470" height="352" alt="Office2010Buttons" src="https://github.com/user-attachments/assets/4c78b487-5eda-4570-9269-f30d776bcded" />
+
+A themed Windows Forms button control written in VB.NET, in a single file.
 
 [English](#english) | [فارسی](#persian)
 
